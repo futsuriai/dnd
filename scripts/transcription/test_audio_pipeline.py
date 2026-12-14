@@ -711,6 +711,28 @@ class TestAsrGeminiWindows(unittest.TestCase):
 
 
 class TestDdbRollsAndNotesAndFacts(unittest.TestCase):
+    def test_roll_identity_is_distinct_from_message_identity(self) -> None:
+        data = {"rollId": "a", "rolls": [{"result": {"total": 7}}]}
+        messages = [
+            {"dateTime": 102, "id": "second", "data": data},
+            {"dateTime": 101, "id": "first", "data": data},
+            {"dateTime": 103, "id": "third", "data": dict(data, rollId="b")},
+        ]
+        rolls = ddb_rolls.distinct_rolls(messages)
+        self.assertEqual([r["id"] for r in rolls], ["a", "b"])
+        self.assertEqual(rolls[0]["wall_time"], ddb_rolls.parse_time(101).isoformat())
+
+    def test_message_history_follows_sort_key_and_stops_on_repeated_page(self) -> None:
+        first = {"data": [{"id": "new"}], "lastKey": {"gameId": "1", "dateTime_eventType_userId": "2-dice/roll/fulfilled-3"}}
+        older = {"data": [{"id": "old"}], "lastKey": {"gameId": "1", "dateTime_eventType_userId": "1-dice/roll/fulfilled-3"}}
+        with mock.patch.object(ddb_rolls, "cobalt_token", return_value="token"), mock.patch.object(
+            ddb_rolls, "http", side_effect=[RuntimeError("403"), first, older, older]
+        ) as http:
+            records = ddb_rolls.fetch_pages("1", "3", "cookie", 50)
+        self.assertEqual(records, [{"id": "new"}, {"id": "old"}])
+        self.assertIn("&lastEvaluatedKey=2-dice%2Froll%2Ffulfilled-3", http.call_args_list[2].args[1])
+        self.assertIn("&lastEvaluatedKey=1-dice%2Froll%2Ffulfilled-3", http.call_args_list[3].args[1])
+
     def test_ddb_multi_roll_formatting_and_keyword_weighted_alignment(self) -> None:
         raw_rec = {
             "id": "r1",

@@ -89,8 +89,8 @@ def http(method: str, url: str, headers: dict[str, str], body: bytes | None = No
         with request.urlopen(req, timeout=60) as resp:
             return json.loads(resp.read().decode("utf-8"))
     except error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")[:300]
-        raise RuntimeError(f"{method} {url.split('?')[0]} -> HTTP {exc.code}: {detail}") from exc
+        # Error bodies may echo authorization headers.
+        raise RuntimeError(f"{method} {url.split('?')[0]} -> HTTP {exc.code}") from exc
 
 
 def parse_time(raw) -> datetime | None:
@@ -189,14 +189,22 @@ def fetch_pages(game_id: str, user_id: str, cobalt: str, max_pages: int) -> list
         print(f"paginated rolls endpoint failed ({exc}); falling back to getmessages", file=sys.stderr)
 
     url = f"{GAME_LOG_BASE}/getmessages?gameId={game_id}&userId={user_id}"
+    records = []
     last_key = None
+    seen_keys = set()
     for _ in range(max_pages):
-        page = http("GET", url + (f"&lastKey={parse.quote(json.dumps(last_key))}" if last_key else ""), headers())
+        query = parse.urlencode({"lastEvaluatedKey": last_key}) if last_key else ""
+        page = http("GET", url + ("&" + query if query else ""), headers())
         batch = page.get("data") or []
+        # The game-log client sends only the composite sort key, not the DynamoDB object.
+        last_key = (page.get("lastKey") or {}).get("dateTime_eventType_userId")
+        if last_key and last_key in seen_keys:
+            print("Repeated game-log page; stopping with partial history.", file=sys.stderr)
+            break
         records.extend(batch)
-        last_key = page.get("lastKey")
         if not batch or not last_key:
             break
+        seen_keys.add(last_key)
     return records
 
 
@@ -231,7 +239,7 @@ def normalize_record(record: dict) -> dict | None:
         return None
     total_val = totals[0] if len(totals) == 1 else totals
     return {
-        "id": record.get("id") or record.get("rollId") or data.get("rollId"),
+        "id": data.get("rollId") or record.get("rollId") or record.get("id"),
         "wall_time": when.isoformat(),
         "character_raw": context.get("name") or context.get("characterName") or record.get("characterName") or "",
         "entity_type": context.get("entityType"),
@@ -269,6 +277,19 @@ def latest_cluster(rolls: list[dict], gap_hours: float) -> list[dict]:
     return clusters[-1] if clusters else []
 
 
+def distinct_rolls(raw: list[dict]) -> list[dict]:
+    """Keep the first delivery of each roll, even when message IDs differ."""
+    seen = set()
+    result = []
+    rolls = [r for r in (normalize_record(x) for x in raw) if r]
+    for roll in sorted(rolls, key=lambda r: r["wall_time"]):
+        if roll["id"] and roll["id"] in seen:
+            continue
+        seen.add(roll["id"])
+        result.append(roll)
+    return result
+
+
 def cmd_fetch(args: argparse.Namespace) -> int:
     load_env_file(Path(args.env_file))
     cobalt = os.environ.get("DDB_COBALT_SESSION")
@@ -284,7 +305,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "ddb_raw.json").write_text(json.dumps(raw, indent=1) + "\n", encoding="utf-8")
 
-    rolls = [r for r in (normalize_record(x) for x in raw) if r]
+    rolls = distinct_rolls(raw)
     for roll in rolls:
         roll["character"] = canonical_character(roll["character_raw"], roll.get("entity_type"))
     if args.since:
