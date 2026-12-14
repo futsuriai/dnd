@@ -143,7 +143,8 @@ export const npcs = [
         history: [
             { session: 5, note: 'Killed during pursuit; her pass and notes enabled infiltration.' },
             { session: 6, note: 'Reported missing; workshop examined; Darius alarmed.' },
-            { session: 22, note: 'Reeves confirmed her Director of Research post remains unfilled under ducal and Eulogian scrutiny, while Eduard noted whispers that she had been "not so proper."' }
+            { session: 22, note: 'Reeves confirmed her Director of Research post remains unfilled under ducal and Eulogian scrutiny, while Eduard noted whispers that she had been "not so proper."' },
+            { session: 23, note: 'Donnathan Reeves confirmed her West Side murder remains an unsolved cold case over a month later and noted she had been researching self-sustaining light-crystal water purification.' }
         ],
         connections: [
             { type: 'location', id: 'duskbreaker-lighthouse', reason: 'Director of Research' },
@@ -198,7 +199,8 @@ export const npcs = [
             { session: 10, note: 'Greeted party at the ball; recognized "Orange" Whitaker with dangerous familiarity' },
             { session: 11, note: 'Confronted Nyx about Whitaker identity; revealed romantic relationship with Grand Duke Oliander.' },
             { session: 21, note: 'Eduard reported that Reeves had repeatedly delayed his Lighthouse inquiries, while Witty identified Reeves’s ties to his family as a possible route inside.' },
-            { session: 22, note: 'Attended Witty’s dinner, ruled him out for Faberge’s post, and offered him a funded Lighthouse envoy role in Pharus; Ellara’s Insight 20 read him as controlling and dismissive of Witty, though he sharply objected to coercing servants.' }
+            { session: 22, note: 'Attended Witty’s dinner, ruled him out for Faberge’s post, and offered him a funded Lighthouse envoy role in Pharus; Ellara’s Insight 20 read him as controlling and dismissive of Witty, though he sharply objected to coercing servants.' },
+            { session: 23, note: 'Signed Witty’s Pharus envoy contract, toured him through Floor 27’s warforged lab, revealed imperial and ducal interest in combat-oriented constructs, and confirmed Michelle Faberge’s murder remains a cold case.' }
         ],
         connections: [
             { type: 'location', id: 'duskbreaker-lighthouse', reason: 'Executive at the Lighthouse' },
@@ -225,7 +227,8 @@ export const npcs = [
             { session: 9, note: 'Revealed to be the lover of Donnathan Reeves.' },
             { session: 10, note: 'Hosted the ball celebrating his niece Ophelia\'s return; greeted the party' },
             { session: 11, note: 'Hosted the ball; discussed resistance delays with inner circle.' },
-            { session: 21, note: 'Nyx and Ellara clarified that the Duke funds the independent Lighthouse for Bastion and Hieroterra’s interests, gaining money and prestige without running it.' }
+            { session: 21, note: 'Nyx and Ellara clarified that the Duke funds the independent Lighthouse for Bastion and Hieroterra’s interests, gaining money and prestige without running it.' },
+            { session: 23, note: 'Donnathan Reeves revealed that the Grand Duke and the imperial family are interested in combat-oriented warforged and that the Duke has been helping test them.' }
         ],
         connections: [
             { type: 'location', id: 'bastion-city', reason: 'Seat of ducal power' },

@@ -61,7 +61,8 @@ Session 6 revealed that the Lighthouse conducts a secret basement program to syn
       { session: 8, note: 'Ellara\'s vision of a screaming lamp highlights the suffering infused into every synthetic crystal.' },
       { session: 14, note: 'Berridin briefed Ardwin that shadowed goliaths were being converted into crystals for newer warforged units.' },
       { session: 20, note: 'Witty extracted a head-sized crystal from the fallen titan and identified it as dangerous, cutting-edge Duskbreaker technology capable of powering the construct.' },
-      { session: 21, note: 'Witty’s Investigation 19, aided by Hyr’s blessing, identified the titan’s crystal as artificial, estimated its output at about one hundred ordinary crystals, and suggested overloading its stable matrix could cause catastrophic destruction.' }
+      { session: 21, note: 'Witty’s Investigation 19, aided by Hyr’s blessing, identified the titan’s crystal as artificial, estimated its output at about one hundred ordinary crystals, and suggested overloading its stable matrix could cause catastrophic destruction.' },
+      { session: 23, note: 'Shown powering the nonstop Astral Express rail line to Pharus, while Donnathan Reeves noted Michelle Faberge had also been researching self-sustaining light-crystal water purification.' }
     ]
   },
   {
@@ -75,7 +76,8 @@ Session 6 revealed that the Lighthouse conducts a secret basement program to syn
       { session: 7, note: 'New-model units posted at Bastion East Gate (inactive) and on Lighthouse exterior watch as security posture shifts.' },
       { session: 11, note: 'Reeves mentioned "new models" could easily handle the resistance.' },
       { session: 14, note: 'Party warned Hýrda that dozens of dormant units were stored at the Lighthouse and could be deployed as reinforcements.' },
-      { session: 19, note: 'Modern units and a rider-carrying titan deployed with the ducal army at Hýrda; the party destroyed the titan, with Nyx firing the final bolt.' }
+      { session: 19, note: 'Modern units and a rider-carrying titan deployed with the ducal army at Hýrda; the party destroyed the titan, with Nyx firing the final bolt.' },
+      { session: 23, note: 'Donnathan Reeves showed Witty Floor 27’s development lab, explaining that beta models were moved to guard duty while improved combat-oriented constructs are tested with the Grand Duke and imperial family.' }
     ],
     connections: [
       { type: 'location', id: 'duskbreaker-lighthouse', reason: 'Manufactured and researched here' },
@@ -229,11 +231,13 @@ Recently, the college has opened its doors to the newly rich, if they are willin
       { type: 'location', id: 'duskbreaker-lighthouse', reason: 'Funds scholarship program' },
       { type: 'npc', id: 'donnathan-reeves', reason: 'Alumnus' },
       { type: 'npc', id: 'duke-valerian-oliander', reason: 'Alumnus' },
-      { type: 'npc', id: 'lady-ophelia-xanteres-oliander', reason: 'Recent graduate' }
+      { type: 'npc', id: 'lady-ophelia-xanteres-oliander', reason: 'Recent graduate' },
+      { type: 'character', id: 'witty', reason: 'Alumnus' }
     ],
     history: [
       { session: 8, note: 'Revealed as alma mater where Reeves and Duke Valerian met' },
-      { session: 10, note: 'Lady Ophelia returned from the college, sparking the ball in her honor' }
+      { session: 10, note: 'Lady Ophelia returned from the college, sparking the ball in her honor' },
+      { session: 23, note: 'Donnathan Reeves tasked fellow alumnus Witty with scouting talented minds at the college for Duskbreaker Lighthouse careers.' }
     ]
   },
   {

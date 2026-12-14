@@ -26,6 +26,7 @@ This file is auto-generated. Do not edit manually.
 
 - `abandoned-barn`: Abandoned Barn
 - `arcos`: Arcos
+- `astral-express`: The Astral Express
 - `badwater-well`: Badwater Well
 - `basement-lab`: Basement Synthesis Laboratory
 - `bastion-city`: Bastion City

@@ -135,7 +135,8 @@ export const locations = [
       { session: 7, note: 'Security increased with modern warforged deployment' },
       { session: 8, note: 'Security breach; party\'s rune passes compromised; forecourt battle with warforged' },
       { session: 21, note: 'The party clarified the Lighthouse’s independence from the Duke and chose Witty’s application for Faberge’s vacant position as their way inside to stop the living-subject experiments.' },
-      { session: 22, note: 'Nyx observed modern warforged guarding the exterior during a late-night delivery; Reeves later confirmed Faberge’s research post remains unfilled under ducal and Eulogian scrutiny.' }
+      { session: 22, note: 'Nyx observed modern warforged guarding the exterior during a late-night delivery; Reeves later confirmed Faberge’s research post remains unfilled under ducal and Eulogian scrutiny.' },
+      { session: 23, note: 'Witty signed his Pharus envoy contract on Floor 25, toured the Floor 27 warforged development lab, and triggered a security review of the elevator’s scrycrystal recordings after setting off Pyrotechnics.' }
     ],
     connections: [
       { type: 'location', id: 'bastion-city', reason: 'Located In' }
@@ -614,6 +615,22 @@ export const locations = [
       { type: 'location', id: 'bastion-city', reason: 'Located In' },
       { type: 'npc', id: 'duke-valerian-oliander', reason: 'Ducal residence' },
       { type: 'npc', id: 'donnathan-reeves', reason: 'Frequent visitor' }
+    ]
+  },
+  {
+    id: 'astral-express',
+    name: 'The Astral Express',
+    type: 'poi',
+    description: 'A sleek, smokeless first-class luxury train of chrome and bronze sponsored by Duskbreaker Lighthouse, powered by light-crystal technology for a five-hour nonstop run between Bastion City and Pharus. Shadowed passengers are barred from boarding.',
+    tags: ['train', 'luxury', 'bastion city', 'pharus'],
+    history: [
+      { session: 23, note: 'The party boarded for Pharus; mid-journey, a bandit crime lord and his crew ambushed cabins 304–308 before being killed in a bloody corridor fight.' }
+    ],
+    connections: [
+      { type: 'location', id: 'bastion-city', reason: 'Departs from Bastion City Train Station' },
+      { type: 'location', id: 'pharus', reason: 'Nonstop five-hour destination' },
+      { type: 'location', id: 'duskbreaker-lighthouse', reason: 'Sponsored by and built with Lighthouse technology' },
+      { type: 'lore', id: 'light-crystals', reason: 'Powered by light crystals' }
     ]
   }
 ];

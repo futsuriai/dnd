@@ -4,14 +4,42 @@ Into that fracture step five unlikely allies: Ellara, a faithful acolyte-druid t
 
 export const sessions = [
   {
+    id: 'session-24',
+    title: 'Session 24',
+    subtitle: 'Aftermath on the Express',
+    location: 'The Astral Express · Pharus',
+    date: 'December 20, 2026',
+    time: '11:00 AM EST',
+    upcoming: true,
+    description: 'With the Astral Express ambush ended and Berridin unconscious in the corridor, the party must tend to their wounded, restore their disguises, and deal with the train’s crew and frightened passengers before arriving in Pharus.',
+    highlights: [],
+  },
+  {
     id: 'session-23',
     title: 'Session 23',
-    subtitle: 'The Envoy’s Contract',
-    location: 'Bastion City · Duskbreaker Lighthouse · Lord Whitaker\'s Estate',
-    date: 'TBD',
-    upcoming: true,
-    description: 'Witty heads to the Duskbreaker Lighthouse to review and sign his Pharus envoy contract, while the party debriefs with Ellara and prepares to relocate to the capital as his retinue.',
-    highlights: [],
+    subtitle: 'The Astral Express',
+    location: 'Bastion City · Duskbreaker Lighthouse · The Astral Express',
+    date: 'December 13, 2026',
+    upcoming: false,
+    summaryFile: 'session-23.md',
+    description: 'Witty signs his Pharus envoy contract at Duskbreaker Lighthouse before setting off a smoke bomb in a scrycrystal-monitored elevator. After Berridin withdraws Witty’s full 2,000-gold allowance to fund rail passage, the party boards the light-crystal Astral Express—only to fight a bloody corridor ambush against a bandit crime lord and his crew.',
+    homeRecap: 'Witty signed his Pharus envoy contract at Duskbreaker Lighthouse and toured its 27th-floor warforged lab, but triggered a security footage review after panicking with a smoke bomb in the elevator. Berridin withdrew Witty’s full 2,000-gold allowance—hiding 1,600 gold after funding Nyx and Ysidor’s tickets—before the party boarded the nonstop Astral Express to Pharus. Mid-journey, bandits ambushed their cabins; the party killed the crime lord and his crew, leaving Berridin unconscious and the corridor in chaos.',
+    nextSteps: [
+      'Stabilize and heal Berridin, tend to the party’s wounds, and restore disguises before train guards or staff arrive.',
+      'Handle the aftermath in the Astral Express corridor—bodies, frightened passengers, and crew questions—and search the bandits for clues.',
+      'Reach Pharus, meet Donnathan Reeves’s Lighthouse contact, and balance Witty’s envoy cover with Ellara’s Eulogia business.'
+    ],
+    storyBeat: 'Witty signs on as a Lighthouse envoy to Pharus. A tour of the warforged lab reveals the imperial family’s interest in combat constructs, and Witty’s attempt to fool a scrying orb leaves security reviewing the elevator footage. At the bank, Berridin empties Witty’s account and pockets 1,600 gold after paying for two tickets. On the Astral Express, a knock at Room 305 brings a robber posing as a steward. The fight spills into the corridor, where Nyx pins the last bandit to the floor with a crossbow bolt. Berridin lies unconscious, Ysidor’s disguise is gone, and frightened passengers are still hiding in their cabins.',
+    highlights: [
+      'Witty signs Donnathan Reeves’s Pharus envoy contract (covering passage for him and his valet) and tours Floor 27, where researchers build combat-oriented warforged for the Grand Duke and imperial family.',
+      'Reeves confirms Michelle Faberge’s West Side murder remains an unsolved cold case and mentions she had been researching self-sustaining light-crystal water purification.',
+      'Spotting a scrying orb in the descending elevator (Investigation 18), Witty sets off Pyrotechnics and fakes an attack, prompting Lighthouse staff to flag the scrycrystal recordings for security review.',
+      'Disguised as Kesden, Berridin withdraws Witty’s full 2,000-gold allowance in electrum, gives 400 gold for Nyx and Ysidor’s train tickets, and hides the remaining 1,600 gold after intimidating Nyx (24 vs. 10).',
+      'Ellara postpones checking the Wailing Pig for Darius, bids farewell to Proctor Eduard, and boards the light-crystal Astral Express alongside Witty, Berridin, and disguised Nyx and Ysidor.',
+      'A disguised bandit tries to rob Witty and Berridin in Room 305; Witty quietly alerts the party by sending stone (Sleight of Hand 14), and Berridin cuts the intruder down before Witty runs into a bandit crime lord.',
+      'In a chaotic corridor battle across Witty’s Grease, Ysidor delivers the killing smite to the crime lord while Ellara’s Moonbeam and Nyx’s bolts cut down reinforcements—though Berridin is dropped unconscious.',
+      'Nyx breaks free of Hold Person (WIS save Nat 20) and drives a final crossbow bolt through the bandit deceiver’s head, ending the ambush with the corridor in ruins and passengers terrified.'
+    ],
   },
   {
     id: 'session-22',
