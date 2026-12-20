@@ -85,7 +85,8 @@ export const locations = [
     tags: ['major city', 'ordonne'],
     description: 'The imperial throne’s seat and the heart of the Eulogia of the Eternal Light. Said to be where Nites sacrificed herself to defeat the Shadowed Monarch, the city was founded by The First Emperor.',
     history: [
-      { session: 22, note: 'Donnathan Reeves offered Witty a funded Lighthouse envoy post here to represent Lighthouse interests and scout nearby Torchlight College.' }
+      { session: 22, note: 'Donnathan Reeves offered Witty a funded Lighthouse envoy post here to represent Lighthouse interests and scout nearby Torchlight College.' },
+      { session: 24, note: 'The party arrived at the imperial capital by rail and split into three groups: Witty and Berridin to Lighthouse apartments in the Entertainment District, Ellara with Brother Dante to Eulogian quarters, and Nyx and Ysidor to an inn in an artisan district.' }
     ],
     connections: [
       { type: 'location', id: 'ordonne', reason: 'Located within Ordonne' },
@@ -136,7 +137,8 @@ export const locations = [
       { session: 8, note: 'Security breach; party\'s rune passes compromised; forecourt battle with warforged' },
       { session: 21, note: 'The party clarified the Lighthouse’s independence from the Duke and chose Witty’s application for Faberge’s vacant position as their way inside to stop the living-subject experiments.' },
       { session: 22, note: 'Nyx observed modern warforged guarding the exterior during a late-night delivery; Reeves later confirmed Faberge’s research post remains unfilled under ducal and Eulogian scrutiny.' },
-      { session: 23, note: 'Witty signed his Pharus envoy contract on Floor 25, toured the Floor 27 warforged development lab, and triggered a security review of the elevator’s scrycrystal recordings after setting off Pyrotechnics.' }
+      { session: 23, note: 'Witty signed his Pharus envoy contract on Floor 25, toured the Floor 27 warforged development lab, and triggered a security review of the elevator’s scrycrystal recordings after setting off Pyrotechnics.' },
+      { session: 24, note: 'A Lighthouse representative met Witty and Berridin in Pharus, escorted them toward their Entertainment District apartments with an open restaurant tab, and provided a replacement copy of Reeves’s outreach folio.' }
     ],
     connections: [
       { type: 'location', id: 'bastion-city', reason: 'Located In' }
@@ -624,13 +626,29 @@ export const locations = [
     description: 'A sleek, smokeless first-class luxury train of chrome and bronze sponsored by Duskbreaker Lighthouse, powered by light-crystal technology for a five-hour nonstop run between Bastion City and Pharus. Shadowed passengers are barred from boarding.',
     tags: ['train', 'luxury', 'bastion city', 'pharus'],
     history: [
-      { session: 23, note: 'The party boarded for Pharus; mid-journey, a bandit crime lord and his crew ambushed cabins 304–308 before being killed in a bloody corridor fight.' }
+      { session: 23, note: 'The party boarded for Pharus; mid-journey, a bandit crime lord and his crew ambushed cabins 304–308 before being killed in a bloody corridor fight.' },
+      { session: 24, note: 'After the ambush, the party healed up, claimed bandit loot and a 75-gold public-service reward upon arrival in Pharus, and turned the bodies over to the train guards.' }
     ],
     connections: [
       { type: 'location', id: 'bastion-city', reason: 'Departs from Bastion City Train Station' },
       { type: 'location', id: 'pharus', reason: 'Nonstop five-hour destination' },
       { type: 'location', id: 'duskbreaker-lighthouse', reason: 'Sponsored by and built with Lighthouse technology' },
       { type: 'lore', id: 'light-crystals', reason: 'Powered by light crystals' }
+    ]
+  },
+  {
+    id: 'grand-cathedral',
+    name: 'Grand Cathedral',
+    type: 'landmark',
+    description: 'The primary Eulogian cathedral near the Imperial Palace in Pharus. Beneath it lies a restricted necropolis where the body of Nites is entombed.',
+    tags: ['cathedral', 'eulogia', 'pharus'],
+    history: [
+      { session: 24, note: 'Brother Dante offered Ellara a tour of the cathedral and explained that few may enter the necropolis beneath it, where Nites lies entombed.' }
+    ],
+    connections: [
+      { type: 'location', id: 'pharus', reason: 'Located near the Imperial Palace in Pharus' },
+      { type: 'lore', id: 'eulogia-eternal-light', reason: 'Primary cathedral of the faith' },
+      { type: 'lore', id: 'nites', reason: 'Body entombed in the necropolis beneath' }
     ]
   }
 ];

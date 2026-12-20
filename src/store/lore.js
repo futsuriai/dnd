@@ -107,11 +107,13 @@ Session 6 revealed that the Lighthouse conducts a secret basement program to syn
       { session: 3, note: 'Mentioned by Eduard in a discussion about languages.' },
       { session: 17, note: 'Hyr remembered a young woman likely tied to Nites asking the mountains to move, but the name itself was censored by static.' },
       { session: 18, note: 'Witty recalled scripture teaching that Nites moved the mountains and made the path, sharpening the tension with Hyr saying it moved itself after someone unknown asked.' },
-      { session: 19, note: 'Meri revealed that Nites appears in Hýrda’s history only as far back as the village’s contact with the Empire.' }
+      { session: 19, note: 'Meri revealed that Nites appears in Hýrda’s history only as far back as the village’s contact with the Empire.' },
+      { session: 24, note: 'Brother Dante told Ellara that Nites’s body lies entombed in a restricted necropolis beneath the Grand Cathedral in Pharus.' }
     ],
     connections: [ // Added connection
       { type: 'location', id: 'hieroterra', reason: 'Birthplace' },
       { type: 'location', id: 'pharus', reason: 'Sacrificed herself here' },
+      { type: 'location', id: 'grand-cathedral', reason: 'Body entombed in the necropolis beneath' },
       { type: 'lore', id: 'great-cataclysm', reason: 'Associated with the mountains moving during the cataclysm' }
     ]
   },
@@ -180,11 +182,13 @@ Session 6 revealed that the Lighthouse conducts a secret basement program to syn
       { session: 6, note: 'Implicated in the secret synthesis program through liaison Donnathan Reeves, who delivers subjects.' },
       { session: 9, note: 'Schism regarding warforged mentioned; Eduard argues they are gifts of light.' },
       { session: 18, note: 'Ellara\'s Religion 13 found Hyr\'s revelation mostly compatible with scripture except for the conflict over whether Nites or Hyr moved the mountains.' },
-      { session: 22, note: 'Eduard confirmed the church’s political seat lies in Pharus and stated the Eulogia is scrutinizing Michelle Faberge’s replacement to ensure a proper Eulogian takes the role.' }
+      { session: 22, note: 'Eduard confirmed the church’s political seat lies in Pharus and stated the Eulogia is scrutinizing Michelle Faberge’s replacement to ensure a proper Eulogian takes the role.' },
+      { session: 24, note: 'Brother Dante outlined Eulogia’s Pharus holdings—initiate dormitories, an administrative building, and the Grand Cathedral—and noted that the church’s supreme authority, the Bridegroom of Eulogia, is away on business.' }
     ],
     connections: [
       { type: 'npc', id: 'proctor-eduard', reason: 'Clergy member (Proctor)' },
-      { type: 'npc', id: 'donnathan-reeves', reason: 'Liaison for subject procurement' }
+      { type: 'npc', id: 'donnathan-reeves', reason: 'Liaison for subject procurement' },
+      { type: 'location', id: 'grand-cathedral', reason: 'Primary cathedral in Pharus' }
     ]
   },
   {

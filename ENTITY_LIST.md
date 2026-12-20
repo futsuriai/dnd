@@ -39,6 +39,7 @@ This file is auto-generated. Do not edit manually.
 - `duskbreaker-lighthouse`: Duskbreaker Lighthouse
 - `eulogian-seminary`: Eulogian Seminary
 - `faberge-workshop`: Faberge's Workshop
+- `grand-cathedral`: Grand Cathedral
 - `guard-bar-west`: Unnamed Guard Bar
 - `halfling-quarter`: Halfling Quarter
 - `hariolar-empire`: The Hariolar Empire
@@ -73,6 +74,7 @@ This file is auto-generated. Do not edit manually.
 - `aaron`: Aaron
 - `ardwin`: Ardwin
 - `beth`: Beth
+- `brother-dante`: Brother Dante
 - `cooper`: Cooper
 - `darius`: Darius
 - `dawn`: Dawn

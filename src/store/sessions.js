@@ -4,15 +4,42 @@ Into that fracture step five unlikely allies: Ellara, a faithful acolyte-druid t
 
 export const sessions = [
   {
+    id: 'session-25',
+    title: 'Session 25',
+    subtitle: 'First Steps in the Capital',
+    location: 'Pharus',
+    date: 'January 3, 2027',
+    upcoming: true,
+    description: 'Split across Pharus in three different quarters, the party must settle into their new lodgings, reconnect, and prepare for Witty and Berridin’s Lighthouse briefing alongside Ellara’s tour of the Eulogian dormitories and Grand Cathedral.',
+    highlights: [],
+  },
+  {
     id: 'session-24',
     title: 'Session 24',
-    subtitle: 'Aftermath on the Express',
+    subtitle: 'Three Carriages to Pharus',
     location: 'The Astral Express · Pharus',
     date: 'December 20, 2026',
-    time: '11:00 AM EST',
-    upcoming: true,
-    description: 'With the Astral Express ambush ended and Berridin unconscious in the corridor, the party must tend to their wounded, restore their disguises, and deal with the train’s crew and frightened passengers before arriving in Pharus.',
-    highlights: [],
+    upcoming: false,
+    summaryFile: 'session-24.md',
+    description: 'After healing up and looting the fallen bandits aboard the Astral Express, the party arrives in Pharus and immediately splits three ways—Witty and Berridin to Lighthouse apartments, Ellara into Brother Dante’s care, and Nyx and Ysidor to an old inn in an artisan quarter.',
+    homeRecap: 'Aboard the Astral Express, Ysidor revived Berridin, who claimed a Spell Ring of Refilling, a Staff of the Python, and Slippers of Spider Climbing before train guards cleared the bodies and later paid 75 gold in Pharus. Upon reaching the imperial capital, the party split three ways: a Lighthouse representative escorted Witty and Berridin to Entertainment District apartments, Brother Dante met Ellara on Proctor Eduard’s word, and Nyx led Ysidor to a low-profile inn in an artisan district.',
+    nextSteps: [
+      'Settle into each group’s lodgings and re-establish contact across Pharus to coordinate plans.',
+      'Review Donnathan Reeves’s replacement outreach folio ahead of Witty and Berridin’s meeting at the Duskbreaker Lighthouse offices tomorrow.',
+      'Tour the Eulogian dormitories and the Grand Cathedral with Brother Dante.',
+      'Decide how to divide the train robbery spoils, especially the Staff of the Python and Spell Ring of Refilling.'
+    ],
+    storyBeat: 'Ysidor brings Din back to consciousness aboard the Astral Express. Within minutes, Din is picking the bandits’ pockets. By the time the train pulls into Pharus, he has a staff that turns into a giant snake and a guard waiting to hand him 75 gold. Three carriages take the party in different directions. Witty and Din ride off to a Lighthouse suite, Brother Dante tells Ellara that Nites lies beneath the Grand Cathedral, and Nyx leads Ysidor to an inn he remembers from five years ago.',
+    highlights: [
+      'Ysidor revives Berridin with Lay on Hands, and Ellara refuses Nyx’s suggestion to vaporize the bandits’ bodies before Berridin loots a Spell Ring of Refilling, Staff of the Python, and Slippers of Spider Climbing.',
+      'Train guards clear the bodies into storage; Berridin negotiates for a public-service reward (Persuasion 16) and receives 75 gold upon arrival in Pharus.',
+      'During the short rest, Berridin demonstrates the Staff of the Python’s giant constrictor snake form, and he and Witty pull a Prestidigitation prank on Ysidor (Witty Performance 26, Nat 20; Ysidor Insight 21).',
+      'The sheer size of Pharus stuns Ellara and Ysidor as the train passes through the city wall and into streets lined with light-crystal lamps.',
+      'A Lighthouse representative whisks Witty and Berridin to Entertainment District apartments with an open tab, a replacement copy of Reeves’s folio, and an office meeting tomorrow.',
+      'Brother Dante, an elven clergyman of twenty years in Pharus, meets Ellara on Proctor Eduard’s missive and escorts her toward the Eulogian dormitories.',
+      'Dante explains Eulogia’s capital holdings, notes that the Bridegroom of Eulogia is away on business, and offers to bring Ellara to the Grand Cathedral above Nites’s restricted necropolis.',
+      'Left at the station, Nyx recalls a safe, low-profile inn from five years earlier (History 19, Nat 20) and hires a carriage to take himself and Ysidor to an artisan district.'
+    ],
   },
   {
     id: 'session-23',

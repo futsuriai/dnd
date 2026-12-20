@@ -400,6 +400,23 @@ export const npcs = [
             { type: 'npc', id: 'donnathan-reeves', reason: 'Met in Pharus' },
             { type: 'location', id: 'pharus', reason: 'Imperial residence' }
         ]
+    },
+    {
+        id: 'brother-dante',
+        name: 'Brother Dante',
+        role: 'Eulogian Clergy',
+        location: 'Pharus',
+        description: 'A tall young elven Eulogian clergyman who has served in Pharus for twenty years and resides at the church’s capital dormitories.',
+        history: [
+            { session: 24, note: 'Met Ellara at Pharus Train Station on Proctor Eduard’s missive, escorted her toward the Eulogian dormitories, and offered to show her the Grand Cathedral.' }
+        ],
+        connections: [
+            { type: 'location', id: 'pharus', reason: 'Serves in the capital' },
+            { type: 'lore', id: 'eulogia-eternal-light', reason: 'Clergy of the faith' },
+            { type: 'npc', id: 'proctor-eduard', reason: 'Received his missive expecting Ellara' },
+            { type: 'character', id: 'ellara', reason: 'Assigned guide in Pharus' },
+            { type: 'location', id: 'grand-cathedral', reason: 'Offered to guide Ellara there' }
+        ]
     }
 ];
 
